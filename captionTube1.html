@@ -1,0 +1,72 @@
+<!DOCTYPE HTML>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>CationTubeテスト</title>
+</head>
+<body>
+
+<hr>
+<div id="sample"></div><br>
+
+
+<div id="playUrl"></div>
+再生動画ID<br>
+<input type="text" id="saiseiID"><br>
+<button type="button" id="" style="margin-top:10px;" onclick="SetPlayId()">
+セット
+</button><br>
+<button type="button" id="" style="margin-top:10px;" onclick="UnSetPlayId()">
+アンセット
+</button><br>
+<br>
+
+
+<hr>
+cap1:<br>
+<span id = "capSpan1"></span>
+<br>
+
+<hr>
+cap2:<br>
+<span id = "capSpan2"></span>
+<br>
+
+<hr>
+cap3:<br>
+<span id = "capSpan3"></span>
+<br>
+
+<hr>
+cap4:<br>
+<span id = "capSpan4"></span>
+<br>
+
+<hr>
+cap5:<br>
+<span id = "capSpan5"></span>
+<br>
+
+<hr>
+<span id="ImportTimeAndCaption1DataFlgSpan"></span><br>
+
+cap1:<input type="file" id="fileOfTimeAndCaption1"><br>
+cap2:<input type="file" id="fileOfTimeAndCaption2"><br>
+cap3:<input type="file" id="fileOfTimeAndCaption3"><br>
+cap4:<input type="file" id="fileOfTimeAndCaption4"><br>
+cap5:<input type="file" id="fileOfTimeAndCaption5"><br>
+<button type="button" id="LoadTimeAndCaption1DataBtn" style="margin-top:10px;" onclick="ImportTimeAndCaption1Data()">
+一連の時間別字幕リストデータを読み込み
+</button><br>
+
+
+
+<br>
+
+
+<script src="js/jquery-3.3.1.min.js"></script>
+<script src="js/captionTube1.js"></script>
+
+
+</body>
+</html>
