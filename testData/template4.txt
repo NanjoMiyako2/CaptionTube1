@@ -1,0 +1,28 @@
+function ImportTimeAndCaption1Data(){
+
+      if (1 <= fileRef#NUM#.files.length) {
+			var reader#NUM# = new FileReader();
+			//ファイル読み出し完了後の処理を記述
+			reader.onload = function (theFile) {
+			var content = theFile.target.result;
+			g_TimeAndCaption#NUM#Data = content.split(/\n/);
+			currentCap#NUM#Idx = 0;
+			}
+
+        }
+
+
+function ChangeCap1(){
+
+	for(currentCap#NUM#Idx = 0; currentCap#NUM#Idx < Math.min(g_TimeAndCaption#NUM#Data.length, 9999); currentCap#NUM#Idx++){
+		cmd1 = g_TimeAndCaption#NUM#Data[currentCap#NUM#Idx].split(',')
+		sec1 = cmd1[0]
+		sec2 = sec1 - 2.0;
+		
+		var currentTime = ytPlayer.getCurrentTime();
+		if(currentTime >= sec2 && currentTime <= sec1){
+			currentCap#NUM#Idx++;
+			capText#NUM# = cmd1[1]
+			SetCap#NUM#(capText#NUM#)
+		}
+	}
